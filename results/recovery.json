@@ -1,0 +1,162 @@
+[
+  {
+    "scenario": "churn",
+    "algorithm": "Chord",
+    "seed": 2601,
+    "threshold_pct": 93.0405878236529,
+    "recovery_s": 0.0,
+    "status": "no_initial_drop"
+  },
+  {
+    "scenario": "churn",
+    "algorithm": "Chord",
+    "seed": 2602,
+    "threshold_pct": 92.77777777777777,
+    "recovery_s": 0.0,
+    "status": "no_initial_drop"
+  },
+  {
+    "scenario": "churn",
+    "algorithm": "Chord",
+    "seed": 2603,
+    "threshold_pct": 93.05890227576974,
+    "recovery_s": 0.0,
+    "status": "no_initial_drop"
+  },
+  {
+    "scenario": "churn",
+    "algorithm": "Chord",
+    "seed": 2604,
+    "threshold_pct": 93.19397993311037,
+    "recovery_s": 0.0,
+    "status": "no_initial_drop"
+  },
+  {
+    "scenario": "churn",
+    "algorithm": "Chord",
+    "seed": 2605,
+    "threshold_pct": 93.08580858085809,
+    "recovery_s": 0.0,
+    "status": "no_initial_drop"
+  },
+  {
+    "scenario": "churn",
+    "algorithm": "Ping-pong",
+    "seed": 2601,
+    "threshold_pct": 44.755073477956614,
+    "recovery_s": null,
+    "status": "censored"
+  },
+  {
+    "scenario": "churn",
+    "algorithm": "Ping-pong",
+    "seed": 2602,
+    "threshold_pct": 46.043771043771045,
+    "recovery_s": null,
+    "status": "censored"
+  },
+  {
+    "scenario": "churn",
+    "algorithm": "Ping-pong",
+    "seed": 2603,
+    "threshold_pct": 44.732262382864796,
+    "recovery_s": 0.0,
+    "status": "no_initial_drop"
+  },
+  {
+    "scenario": "churn",
+    "algorithm": "Ping-pong",
+    "seed": 2604,
+    "threshold_pct": 44.096989966555185,
+    "recovery_s": null,
+    "status": "censored"
+  },
+  {
+    "scenario": "churn",
+    "algorithm": "Ping-pong",
+    "seed": 2605,
+    "threshold_pct": 46.48514851485149,
+    "recovery_s": null,
+    "status": "censored"
+  },
+  {
+    "scenario": "mass",
+    "algorithm": "Chord",
+    "seed": 2601,
+    "threshold_pct": 95.0,
+    "recovery_s": 0.0,
+    "status": "no_initial_drop"
+  },
+  {
+    "scenario": "mass",
+    "algorithm": "Chord",
+    "seed": 2602,
+    "threshold_pct": 95.0,
+    "recovery_s": 0.0,
+    "status": "no_initial_drop"
+  },
+  {
+    "scenario": "mass",
+    "algorithm": "Chord",
+    "seed": 2603,
+    "threshold_pct": 95.0,
+    "recovery_s": 0.0,
+    "status": "no_initial_drop"
+  },
+  {
+    "scenario": "mass",
+    "algorithm": "Chord",
+    "seed": 2604,
+    "threshold_pct": 95.0,
+    "recovery_s": 0.0,
+    "status": "no_initial_drop"
+  },
+  {
+    "scenario": "mass",
+    "algorithm": "Chord",
+    "seed": 2605,
+    "threshold_pct": 95.0,
+    "recovery_s": 0.0,
+    "status": "no_initial_drop"
+  },
+  {
+    "scenario": "mass",
+    "algorithm": "Ping-pong",
+    "seed": 2601,
+    "threshold_pct": 54.69209237228832,
+    "recovery_s": null,
+    "status": "censored"
+  },
+  {
+    "scenario": "mass",
+    "algorithm": "Ping-pong",
+    "seed": 2602,
+    "threshold_pct": 54.93265993265994,
+    "recovery_s": null,
+    "status": "censored"
+  },
+  {
+    "scenario": "mass",
+    "algorithm": "Ping-pong",
+    "seed": 2603,
+    "threshold_pct": 54.17001338688086,
+    "recovery_s": null,
+    "status": "censored"
+  },
+  {
+    "scenario": "mass",
+    "algorithm": "Ping-pong",
+    "seed": 2604,
+    "threshold_pct": 54.598662207357854,
+    "recovery_s": null,
+    "status": "censored"
+  },
+  {
+    "scenario": "mass",
+    "algorithm": "Ping-pong",
+    "seed": 2605,
+    "threshold_pct": 54.73597359735974,
+    "recovery_s": null,
+    "status": "censored"
+  }
+]

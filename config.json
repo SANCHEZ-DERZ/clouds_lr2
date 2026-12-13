@@ -1,0 +1,18 @@
+{
+  "student": "Дерзновенко Александр",
+  "group": "БПМ-23-ПО-3",
+  "variant": 26,
+  "nodes": 1050,
+  "failure_percent": 7,
+  "queries": 15050,
+  "bits": 16,
+  "successors": 8,
+  "duration_s": 1200,
+  "maintenance_s": 5,
+  "mean_uptime_s": 450,
+  "lookup_timeout_ms": 5000,
+  "rpc_timeout_ms": 30,
+  "window_s": 30,
+  "seeds": [2601, 2602, 2603, 2604, 2605],
+  "repository_url": "https://github.com/SANCHEZ-DERZ/clouds_lr2"
+}
